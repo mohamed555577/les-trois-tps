@@ -1,0 +1,12 @@
+a={"python","c","sql","git"}
+b={"python","java","sql","linux"}
+d=a.intersection(b)
+print(d)
+s=a.difference(b)
+print("competences propre de group a",s)
+d=b.difference(a)
+print(d)
+g=a.union(b)
+print(g)
+s=b.issubset(a)
+print(s)

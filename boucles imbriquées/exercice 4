@@ -1,0 +1,10 @@
+ch=input("ch=")
+s.ch=input("s.ch")
+i=0
+
+while i<len(ch):
+    nb=nb+1
+    j=0
+    while j< len(s.ch):
+        if i=j
+

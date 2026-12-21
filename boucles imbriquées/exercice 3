@@ -1,0 +1,12 @@
+a=input("saisir la chaine:  ")
+rt=""
+i=0
+while i<len(a):
+    nb=1
+    for d in a[i+1::]:
+        if d!= a[i]:
+            break
+        nb=nb+1
+    rt=rt+a[i]+str(nb)
+    i=i+nb
+print(rt) 

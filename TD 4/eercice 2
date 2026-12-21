@@ -1,0 +1,35 @@
+frequences=[72,75,80,78,90,76,82]
+print(frequences)
+frequences.append(79)
+print(frequences)
+frequences.sort()
+print(frequences)
+frequences.sort(reverse=True)
+print(frequences)
+s=0
+for i in range(len(frequences)):
+    if frequences[i]==80:
+        s=s+1
+print("le nombre de mesures egale ",s)
+cot=0
+for i in range(len(frequences)):
+
+   if frequences[i]==90:
+      cot=1
+      break
+   else:
+        cot=2
+if cot==1:
+    print("la frequence 90 exicte")
+else:
+    print("la frequence 90 n'exicte pas")
+p=[]
+for i in range(len(frequences)):
+     if frequences[i]>80:
+        p.append(frequences[i])
+print(p)
+s=0
+for i in range(len(frequences)):
+    s=s+frequences[i]
+f=s/len(frequences)
+print(f"la moyenne est {f:.2f}")

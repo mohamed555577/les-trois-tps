@@ -1,10 +1,22 @@
-ch=input("ch=")
-s.ch=input("s.ch")
-i=0
+ch=input("saisie la chaine")
+sous_ch=input("saisir la sous chaine")
+ch_min=ch.lower
+sous_ch_min=sous_ch.lower
+m=len(ch_min)
+n=len(sous_ch_min)
+p=[]
+for i in range (m-n+1): 
+   correspent=True
+    for j in range(n):
+        if ch_min[i+j]=sous_ch[j]:
+            correspent=False
+            break
+    if correspent:
+        p.append(i)
+if p:
+        print("oui la chaine contient la sous chainde et la position",p)
+else:
+        print("non")
 
-while i<len(ch):
-    nb=nb+1
-    j=0
-    while j< len(s.ch):
-        if i=j
 
+ 

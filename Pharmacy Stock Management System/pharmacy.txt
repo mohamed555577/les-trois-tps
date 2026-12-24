@@ -1,0 +1,20 @@
+PH-001,Doliprane 1000mg,Antalgiques,22.5,65
+PH-002,Efferalgan 500mg,Antalgiques,19.0,60
+PH-003,Spasfon Lyoc,Antispasmodiques,34.0,30
+PH-004,Smecta Fraise,Gastro-enterologie,48.5,25
+PH-005,Biafine Emulsion,Soins de la peau,78.0,15
+PH-006,Vichy Mineral 89 Serum,Soins du visage,215.0,16
+PH-007,La Roche-Posay Effaclar Gel,Soins du visage,142.0,24
+PH-008,Avene Eau Thermale 300ml,Soins du visage,95.0,32
+PH-009,CeraVe Gel Moussant,Soins du visage,135.0,27
+PH-010,Uriage Bariederm Levres,Soins du visage,58.0,42
+PH-011,Isdin FusionWater SPF50,Protection solaire,185.0,26
+PH-012,Anthelios UVMune 400 SPF50,Protection solaire,192.0,31
+PH-013,Klorane Shampooing Camomille,Soins capillaires,84.0,25
+PH-014,Ducray Anaphase Shampooing,Soins capillaires,122.0,19
+PH-015,Magne B6 Comprimes,Vitamines et mineraux,67.0,50
+PH-016,Vitamine D3 1000UI Gouttes,Vitamines et mineraux,54.0,45
+PH-017,Biseptine Solution 100ml,Premiers secours,52.0,40
+PH-018,Pansements Steriles Assortis,Premiers secours,28.0,70
+PH-019,Mustela Gel Lavant Doux 500ml,Hygiene bebe,112.0,22
+PH-020,Parodontax Complete 75ml,Hygiene bucco-dentaire,53.0,28

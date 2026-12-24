@@ -9,7 +9,7 @@ cte=0
 for i in range (len(patient)):
     if patient[i]=="ahmed":
         cte=1
-if cte :
+if cte ==1:
     print("ahmed exicte dans le tuple")
 else:
     print("ahmed n'exicte paas dans le tuple")
